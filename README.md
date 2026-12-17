@@ -80,6 +80,7 @@ Live site: <https://producdevity.github.io/MiyooMini-Ports/>
 | [Fallout](https://github.com/cacuracaptors/fallout1-ce-miyoomini/releases) | RPG | Playable | Owned data | cacuracaptors |
 | [Fallout 2](https://github.com/cacuracaptors/fallout2-ce-miyoomini/releases) | RPG | Playable | Owned data | cacuracaptors |
 | [Mines of Moria](https://github.com/mxmgorin/moria-handheld/releases) | RPG | Playable | Free | mxmgorin |
+| [MINICRAFT+](https://github.com/nodigit/Minicraft-Miyoo-Mini/releases) | RPG | Playable | Free | nodigit |
 | [Monk Tower](https://github.com/mxmgorin/monktower-handheld/releases) | RPG | Playable | Free | mxmgorin |
 | [Stardew Valley](https://github.com/Producdevity/stardew-valley-miyoo-mini-port/releases) | RPG, Simulation | Experimental | Owned data | Producdevity | EmuReady |
 | [The Legend of Zelda: Ocarina of Time](https://github.com/cacuracaptors/oot-miyoomini/releases) | RPG, Platform | Playable | Owned data | cacuracaptors |
