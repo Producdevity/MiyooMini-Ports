@@ -828,7 +828,7 @@
       "assets": "free",
       "upstream": "https://github.com/nodigit/Minicraft-Miyoo-Mini/releases",
       "image": "https://raw.githubusercontent.com/nodigit/Minicraft-Miyoo-Mini/refs/tags/v0.91/screenshots/MINICRAFT%2B_002.png",
-      "notes": "Minicraft is a 2D Minecraft demake created by Markus "Notch" Persson for the Ludum Dare 22 game jam. Ported to the Miyoo devices, the game also benefits from various upgrades and additions from the community's Minicraft+ project.",
+      "notes": "Minicraft is a 2D Minecraft demake created by Markus 'Notch' Persson for the Ludum Dare 22 game jam. Ported to the Miyoo devices, the game also benefits from various upgrades and additions from the community's Minicraft+ project.",
       "porter": ["nodigit"]
     },
   ]
