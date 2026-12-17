@@ -820,6 +820,16 @@
       "image": "https://raw.githubusercontent.com/mroxfordyazuka/Playload-Miyoo/HEAD/docs/game.png",
       "notes": "Unofficial port of Takashi Kitao's Playload, the tiny game engine whose games fit in a link. The Playload Arcade games are included. On Mini Plus, use Wi-Fi to get new Arcade games, send game links from a phone, and write games from a browser with the dev panel. Tested on Mini Plus with Onion OS 4.2+; other Minis, spruceOS and sprigUI are untested. A few 3D games run slowly.",
       "porter": ["mroxfordyazuka"]
-    }
+    },
+    {
+      "name": "MINICRAFT+",
+      "categories": ["rpg"],
+      "status": "playable",
+      "assets": "free",
+      "upstream": "https://github.com/nodigit/Minicraft-Miyoo-Mini/releases",
+      "image": "https://raw.githubusercontent.com/nodigit/Minicraft-Miyoo-Mini/refs/tags/v0.91/screenshots/MINICRAFT%2B_002.png",
+      "notes": "Minicraft is a 2D Minecraft demake created by Markus "Notch" Persson for the Ludum Dare 22 game jam. Ported to the Miyoo devices, the game also benefits from various upgrades and additions from the community's Minicraft+ project.",
+      "porter": ["nodigit"]
+    },
   ]
 }
