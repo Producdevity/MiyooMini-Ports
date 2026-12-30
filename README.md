@@ -53,6 +53,7 @@ Live site: <https://producdevity.github.io/MiyooMini-Ports/>
 | [Broforce Lite](https://github.com/jajarom82/broforce-lite/releases) | Arcade, Shooter | Playable | Free | jajarom82 |
 | [Grand Theft Auto](https://github.com/uncannyowly/gta-emiyoolator/releases) | Arcade | Experimental | Owned data | uncannyowly |
 | [Ikachan](https://github.com/yughias/Ikachan-Recomp/releases) | Arcade | Playable | Free | yughias |
+| [Jetpack Joyride](https://github.com/yughias/Jetpack-Joyride-Miyoo/releases) | Arcade | Source only | Owned data | yughias |
 | [joyrider3774 games](https://github.com/joyrider3774/miyoo_mini_games/releases) | Arcade, Puzzle | Playable | Free | Willems Davy |
 | [Minit](https://github.com/devarshi16/minit-miyoo/releases) | Arcade | Experimental | Owned data | devarshi16 |
 | [SkiFree](https://github.com/cacuracaptors/skifree-miyoomini/releases) | Arcade | Playable | Free | cacuracaptors |
@@ -65,6 +66,7 @@ Live site: <https://producdevity.github.io/MiyooMini-Ports/>
 | [Hexen II](https://github.com/cacuracaptors/uhexen2-miyoomini/releases) | FPS | Playable | Owned data | cacuracaptors |
 | [Quake II](https://github.com/Apaczer/quake2-miyoo/releases) | FPS | Playable | Owned data | Apaczer |
 | [Captain Claw](https://github.com/ArticlessCZ-Coder/captain-claw-miyoo/releases) | Platform | Playable | Owned data | ArticlessCZ-Coder |
+| [Celeste](https://github.com/yughias/Celeste-Miyoo/releases) | Platform | Source only | Owned data | yughias |
 | [Jazz Jackrabbit 2](https://github.com/ArticlessCZ-Coder/jazz2-miyoo/releases) | Platform | Playable | Owned data | ArticlessCZ-Coder |
 | [Risk of Rain (2013)](https://github.com/Fnava1/risk-of-rain-miyoo/releases) | Platform | Playable | Owned data | Fnava1 |
 | [SuperTux](https://github.com/andrigamerita/supertux/releases) | Platform | Playable | Free | andrigamerita |
@@ -75,6 +77,7 @@ Live site: <https://producdevity.github.io/MiyooMini-Ports/>
 | [Petals Around the Rose](https://github.com/schizophreek/petals/releases) | Puzzle | Playable | Free | schizophreek |
 | [Zuma Deluxe](https://github.com/Fnava1/zuma-deluxe-miyoo/releases) | Puzzle | Playable | Owned data | Fnava1 |
 | [Elasto Mania](https://github.com/neri-rnd/elma-miyoo/releases) | Racing, Platform | Playable | Owned data | neri-rnd |
+| [Hill Climb Racing](https://github.com/yughias/Hill-Climb-Racing-Miyoo/releases) | Racing, Arcade | Source only | Owned data | yughias |
 | [Mario Kart 64](https://github.com/cacuracaptors/mk64-miyoomini/releases) | Racing | Playable | Owned data | cacuracaptors |
 | [Super Haxagon](https://github.com/RedTopper/Super-Haxagon/releases) | Reflex | Playable | Free | RedTopper |
 | [Fallout](https://github.com/cacuracaptors/fallout1-ce-miyoomini/releases) | RPG | Playable | Owned data | cacuracaptors |
