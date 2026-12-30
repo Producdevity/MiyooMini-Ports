@@ -774,31 +774,31 @@
     {
       "name": "Celeste",
       "categories": ["platform"],
-      "status": "playable",
+      "status": "source-only",
       "assets": "owned",
       "upstream": "https://github.com/yughias/Celeste-Miyoo/releases",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Celeste_box_art_cropped.png/960px-Celeste_box_art_cropped.png?utm_source=it.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-      "notes": "Celeste game ported for Miyoo Mini. You need a linux DRM-free version",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Celeste_box_art_cropped.png/960px-Celeste_box_art_cropped.png",
+      "notes": "Build for Miyoo Mini with Onion OS from your DRM-free Linux itch.io copy (1.4.0.0 tested). Build on Linux or WSL. Mini Plus is untested.",
       "porter": ["yughias"]
     },
     {
       "name": "Jetpack Joyride",
       "categories": ["arcade"],
-      "status": "playable",
+      "status": "source-only",
       "assets": "owned",
       "upstream": "https://github.com/yughias/Jetpack-Joyride-Miyoo/releases",
-      "image": "https://upload.wikimedia.org/wikipedia/it/8/8b/JetpackJoyride.png?utm_source=it.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
-      "notes": "Jetpack Joyride android conversion layer for Miyoo Mini. Version 1.6.1 is needed",
+      "image": "https://upload.wikimedia.org/wikipedia/it/8/8b/JetpackJoyride.png",
+      "notes": "Build for Miyoo Mini with Onion OS using your Android 1.6.1 APK. Build on x86-64 Linux or WSL.",
       "porter": ["yughias"]
     },
     {
       "name": "Hill Climb Racing",
-      "categories": ["arcade"],
-      "status": "playable",
+      "categories": ["racing", "arcade"],
+      "status": "source-only",
       "assets": "owned",
       "upstream": "https://github.com/yughias/Hill-Climb-Racing-Miyoo/releases",
       "image": "https://store-images.s-microsoft.com/image/apps.60276.9007199266379485.0129a341-a508-4be9-aebb-f759d86a5541.d581f498-93e5-4b1f-82ae-04de5add9f41?h=307",
-      "notes": "Hill Climb Racing android conversion layer for Miyoo Mini. Version 1.48.1 is needed",
+      "notes": "Build for Miyoo Mini with Onion OS using your Android 1.48.1 APK for Android 4.2 and later. Build on x86-64 Linux or WSL.",
       "porter": ["yughias"]
     },
     {
