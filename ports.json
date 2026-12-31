@@ -860,6 +860,16 @@
       "image": "https://raw.githubusercontent.com/nodigit/Minicraft-Miyoo-Mini/refs/tags/v0.91/screenshots/MINICRAFT%2B_002.png",
       "notes": "Minicraft is a 2D Minecraft demake created by Markus 'Notch' Persson for the Ludum Dare 22 game jam. Ported to the Miyoo devices, the game also benefits from various upgrades and additions from the community's Minicraft+ project.",
       "porter": ["nodigit"]
+    },
+    {
+      "name": "Drag'nTail",
+      "categories": ["arcade"],
+      "status": "playable",
+      "assets": "free",
+      "upstream": "https://github.com/BatsInTheFog/dragntail/releases",
+      "image": "https://raw.githubusercontent.com/BatsInTheFog/dragntail/main/cover.png",
+      "notes": "Original dragon arena game with hordes, bosses and unlockables. Offline, nothing to supply. Needs Onion's Ports Collection: copy the Roms folder, run ~Import ports once, then find it under Games > Ports. Tested on Mini Plus and Mini Flip.",
+      "porter": ["BatsInTheFog"]
     }
   ]
 }
